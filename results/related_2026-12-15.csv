@@ -1,0 +1,135 @@
+﻿topic,type,query,value
+청약,top,lh 청약,100
+청약,top,주택 청약,95
+청약,top,청약 플러스,66
+청약,top,lh 청약 플러스,53
+청약,top,청약 센터,40
+청약,top,청약 통장,39
+청약,top,청년 청약,38
+청약,top,청년 주택 청약,30
+청약,top,sh 청약,24
+청약,top,청약 저축,19
+청약,top,청약 철회,18
+청약,top,주택 청약 통장,17
+청약,top,lh 주택 청약,16
+청약,top,gh 청약,16
+청약,top,lh 청약 센터,14
+청약,top,청약 신청,13
+청약,top,아파트 청약,13
+청약,top,청년 주택 드림 청약,11
+청약,top,gh 청약 센터,10
+청약,top,주택 청약 종합 저축,10
+청약,top,행복 주택 청약,9
+청약,top,서울 청약,9
+청약,top,sh 청약 센터,9
+청약,top,청약 일정,8
+청약,top,청년 주택 드림 청약 통장,8
+청약,rising,bmc 청약 센터,500
+청약,rising,sh 인터넷 청약 시스템,120
+청약,rising,공모주 청약,80
+청약,rising,롤 청약 철회,70
+아파트,top,압구정 현대 아파트,100
+아파트,top,신비 아파트,47
+아파트,top,아파트 시세,40
+아파트,top,서울 아파트,37
+아파트,top,임대 아파트,28
+아파트,top,주공 아파트,20
+아파트,top,여의도 대교 아파트,19
+아파트,top,아파트 아이,15
+아파트,top,자이 아파트,14
+아파트,top,은마 아파트,13
+아파트,top,아파트 관리비,12
+아파트,top,lh 아파트,10
+아파트,top,압구정 신현대 아파트,8
+아파트,top,아파트 청약,8
+아파트,top,아파트 경매,7
+아파트,top,아파트 평면도,6
+아파트,top,아파트 실거래 가,6
+아파트,top,공동 관리 아파트,6
+아파트,top,아파트 관리 신문,5
+아파트,top,아파트 브랜드,5
+아파트,top,신비 아파트 귀신,5
+아파트,top,천룡 인 아파트,3
+아파트,top,장원 아파트,1
+아파트,rising,압구정 신현대 아파트,1500
+아파트,rising,압구정 현대 아파트,400
+아파트,rising,장원 아파트,300
+아파트,rising,여의도 대교 아파트,250
+아파트,rising,공동 관리 아파트,120
+아파트,rising,천룡 인 아파트,100
+종합소득세,top,종합 소득세,100
+종합소득세,top,종합 소득세 신고,29
+종합소득세,top,종합 소득세 납부,8
+종합소득세,top,종합 소득세 환급,6
+종합소득세,top,종합 소득세 세율,6
+종합소득세,top,금융 종합 소득세,5
+종합소득세,top,종합 소득세 기준,5
+종합소득세,top,종합 소득세 과세 표준,5
+종합소득세,top,종합 소득세 계산,3
+종합소득세,top,종합 소득세 신고 대상,3
+종합소득세,top,종합 소득세 신고 방법,3
+종합소득세,top,종합 소득세 중간 예납,3
+종합소득세,top,종합 소득세 신고 기간,3
+종합소득세,top,종합 소득세 구간,2
+종합소득세,top,종합 소득세 확인,2
+종합소득세,top,프리랜서 종합 소득세,2
+종합소득세,top,종합 소득세 환급금 조회,1
+종합소득세,top,종합 소득세 계산기,1
+종합소득세,top,종합 소득세 과세 표준 확정 신고 및 납부 계산서,1
+종합소득세,top,프리랜서 종합 소득세 신고,1
+종합소득세,top,종합 소득세 세율 구간,1
+종합소득세,top,종합 소득세 란,1
+종합소득세,rising,종합 소득세 환급금 조회,110
+종합소득세,rising,프리랜서 종합 소득세 신고,50
+종합소득세,rising,종합 소득세 신고 기간,50
+구독서비스,top,구독 서비스,100
+AI,top,모두 ai,100
+AI,top,모두 의 ai,97
+AI,top,클로드 ai,57
+AI,top,구글 ai,45
+AI,top,피클 ai,36
+AI,top,제미 나이 ai,35
+AI,top,무료 ai,34
+AI,top,ai 안경,33
+AI,top,ai 영상,29
+AI,top,ai 추천,26
+AI,top,google ai,24
+AI,top,claude ai,21
+AI,top,뮤즈 ai,21
+AI,top,gemini ai,19
+AI,top,ai 에이전트,18
+AI,top,ai 모드,18
+AI,top,오픈 ai,17
+AI,top,muse ai,15
+AI,top,슬 더스 ai,14
+AI,top,ai 비서,14
+AI,top,ai studio,13
+AI,top,ai 채팅,13
+AI,top,ai 스튜디오,12
+AI,top,ai 데이터 센터,9
+AI,top,슬 더스 2 ai,9
+AI,rising,모두 의 ai 사용법,5750
+AI,rising,광명시,4400
+AI,rising,광명시 ai,2750
+AI,rising,톡톡 박사,2300
+AI,rising,모두 의 ai 다운로드,2200
+AI,rising,에 이닷 올,1800
+AI,rising,모두 의 ai 사이트,1300
+AI,rising,카카오 모두 의 ai,1300
+AI,rising,이음 큐브,1150
+AI,rising,모두 아이,850
+AI,rising,모두 의 ai 사용 방법,700
+AI,rising,뮤즈 ai,700
+AI,rising,모두 의 ai 디시,500
+AI,rising,모두 의 ai 앱,500
+AI,rising,모두 의 ai,500
+AI,rising,muse ai,500
+AI,rising,모두 ai,450
+AI,rising,슬 더스 2 ai 모드,400
+AI,rising,슬 더스 ai 모드,350
+AI,rising,삼성 ai 안경,300
+AI,rising,슬 더스 2 ai,300
+AI,rising,젠틀 몬스터 ai 안경,250
+AI,rising,모두 의 ai 성능,200
+AI,rising,슬 더스 ai,160
+AI,rising,ai 안경 가격,120
